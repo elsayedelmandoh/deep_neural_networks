@@ -28,6 +28,6 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 
 ## Author
 
-developed by
+Developed by
 
-* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+* Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
